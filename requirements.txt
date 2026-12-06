@@ -1,0 +1,13 @@
+# Verified against the environment the reported results were produced in.
+# Python 3.11.9 on Windows 11.
+
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+xgboost==3.2.0
+shap==0.51.0
+
+# pandas is pulled in by shap. Pinned to 2.2.3 because an Application Control
+# policy on the machine used blocked other builds; not a correctness requirement.
+pandas==2.2.3
